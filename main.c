@@ -4,19 +4,26 @@
 #include <stdio.h>
 #include <math.h>
 
+
 #define WIDTH 640
 #define HEIGHT 400
 
+
 uint32_t framebuffer[WIDTH * HEIGHT];
+
 
 void put_pixel(int x, int y, uint32_t xrgb8888);
 
+
 void clear(uint32_t xrgb8888);
+
 
 void clear_rgb(uint8_t r, uint8_t g, uint8_t b);
 
+
 int main(int argc, char* argv[]) 
 {
+    
     if (!SDL_Init(SDL_INIT_VIDEO)) 
     {
         fprintf(stderr, "SDL Init failed: %s\n", SDL_GetError());
@@ -78,9 +85,9 @@ int main(int argc, char* argv[])
 
     double delta = 0;
     double total_elapsed = 0;
-
-    while (is_running) {
-
+ 
+    while (is_running) 
+    {
         uint64_t start = SDL_GetPerformanceCounter();
 
         /* Poll awaiting events */
@@ -126,10 +133,12 @@ int main(int argc, char* argv[])
     return EXIT_SUCCESS;
 }
 
+
 void put_pixel(int x, int y, uint32_t xrgb8888) 
 {
     framebuffer[x + y * WIDTH] = xrgb8888;
 }
+
 
 void clear(uint32_t xrgb8888) 
 {
@@ -138,6 +147,7 @@ void clear(uint32_t xrgb8888)
         framebuffer[i] = xrgb8888;
     }
 }
+
 
 void clear_rgb(uint8_t r, uint8_t g, uint8_t b)
 {
