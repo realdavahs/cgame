@@ -37,13 +37,7 @@ typedef struct {
     bg_tiledef_t *bg_tiledefs; uint16_t bg_count;
 } tiledefs_t; 
 
-typedef struct {
-    SDL_Texture *fg_atlas; uint16_t fg_tile_size;
-    SDL_Texture *bg_atlas; uint16_t bg_tile_size;
-} tile_assets_t;
 
+bool load_tiledefs(tiledefs_t *tiledefs, const char *fg_tiledefs_path, const char *bg_tiledefs_path);
 
-bool load_tile_configs(tiledefs_t *tiledefs, tile_assets_t *tile_assets, const char *path);
-
-
-void free_tile_configs(tiledefs_t *tiledefs, tile_assets_t *tile_assets);
+void free_tiledefs(tiledefs_t *tiledefs);
