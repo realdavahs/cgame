@@ -4,10 +4,10 @@
 
 
 typedef struct {
-    SDL_Texture *fg_atlas; uint16_t fg_tile_size;
-    SDL_Texture *bg_atlas; uint16_t bg_tile_size;
-    tile_atlas_data_t *fg_tile_atlas_data; uint16_t tile_count;
-    tile_atlas_data_t *bg_tile_atlas_data; uint16_t tile_count;
+    SDL_Texture *fg_atlas;  uint16_t fg_tile_size;
+    SDL_Texture *bg_atlas;  uint16_t bg_tile_size;
+    tile_atlas_data_t *fg_tile_atlas_data;  uint16_t fg_tile_count;
+    tile_atlas_data_t *bg_tile_atlas_data;  uint16_t bg_tile_count;
 } tile_textures_t;
 
 

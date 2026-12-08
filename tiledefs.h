@@ -1,9 +1,10 @@
 #include <stdbool.h>
+#include <stdint.h>
 
 
 typedef struct {
-    fg_tiledef_t *fg_tiledefs;
-    bg_tiledef_t *bg_tiledefs;
+    fg_tiledef_t *fg_tiledefs;  uint16_t fg_tile_count;
+    bg_tiledef_t *bg_tiledefs;  uint16_t bg_tile_count;
 } tiledefs_t;
 
 
