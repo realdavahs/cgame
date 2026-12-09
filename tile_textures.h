@@ -17,6 +17,7 @@ typedef enum {
 
 
 typedef struct {
+    bool visible;
     auto_tiling_mode_t auto_tiling_mode;
     uint8_t atlas_x;
     uint8_t atlas_y;

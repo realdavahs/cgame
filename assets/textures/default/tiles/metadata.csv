@@ -1,0 +1,6 @@
+#metadata atlas_tile_size=16
+atlas_x,atlas_y,autotiling_mode,visible
+,,,0
+0,0,marching_square,1
+4,0,marching_square,1
+0,4,no_autotiling,1

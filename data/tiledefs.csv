@@ -1,0 +1,5 @@
+name,layer,hardness
+air,none,unbreakable
+dirt,fg,medium
+cave_background,bg,medium
+rock,fg,tough

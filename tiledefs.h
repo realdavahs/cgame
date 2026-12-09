@@ -8,15 +8,16 @@ typedef struct {
 
 
 typedef enum {
+    HARDNESS_UNBREAKABLE = 0,
     HARDNESS_FRAGILE,
     HARDNESS_SOFT,
     HARDNESS_MEDIUM,
     HARDNESS_TOUGH,
-    HARDNESS_UNBREAKABLE
 } hardness_t;
 
 
 typedef enum {
+    LAYER_NONE = 0,
     LAYER_FOREGROUND,
     LAYER_BACKGROUND
 } layer_t;
