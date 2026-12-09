@@ -4,10 +4,8 @@
 
 
 typedef struct {
-    SDL_Texture *fg_atlas;  uint16_t fg_tile_size;
-    SDL_Texture *bg_atlas;  uint16_t bg_tile_size;
-    tile_atlas_data_t *fg_tile_atlas_data;  uint16_t fg_tile_count;
-    tile_atlas_data_t *bg_tile_atlas_data;  uint16_t bg_tile_count;
+    SDL_Texture *atlas;  uint16_t tile_atlas_size;
+    tile_atlas_data_t *tiles_atlas_data;  uint16_t tile_count;
 } tile_textures_t;
 
 
@@ -25,7 +23,7 @@ typedef struct {
 } tile_atlas_data_t;
 
 
-bool load_tile_textures(tile_textures_t *tile_textures, const char *path);
+bool load_tile_textures(tile_textures_t *tile_textures, const char *texture);
 
 
 void free_tile_textures(tile_textures_t *tile_textures);

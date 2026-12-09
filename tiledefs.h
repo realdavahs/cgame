@@ -3,8 +3,7 @@
 
 
 typedef struct {
-    fg_tiledef_t *fg_tiledefs;  uint16_t fg_tile_count;
-    bg_tiledef_t *bg_tiledefs;  uint16_t bg_tile_count;
+    tiledef_t *tdefs; uint16_t tile_count;
 } tiledefs_t;
 
 
@@ -17,14 +16,16 @@ typedef enum {
 } hardness_t;
 
 
-typedef struct {
-    hardness_t hardness;
-} fg_tiledef_t;
+typedef enum {
+    LAYER_FOREGROUND,
+    LAYER_BACKGROUND
+} layer_t;
 
 
 typedef struct {
     hardness_t hardness;
-} bg_tiledef_t;
+    layer_t layer;
+} tiledef_t;
 
 
 bool load_tiledefs(tiledefs_t *tiledefs);

@@ -1,11 +1,7 @@
 #include <inttypes.h>
 
 
+/* Runtime tile data */
 typedef struct {
     uint16_t id;
-} fg_tile_t;
-
-
-typedef struct {
-    uint16_t id;
-} bg_tile_t;
+} tile_t;

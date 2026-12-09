@@ -1,4 +1,4 @@
-#include "tile.h";
+#include "tile.h"
 #include "stdint.h"
 
 
@@ -7,8 +7,8 @@
 
 
 typedef struct {
-    fg_tile_t *fg_tiles;    
-    bg_tile_t *bg_tiles;
+    tile_t* fg_tiles;
+    tile_t* bg_tiles;
     uint16_t width;
     uint16_t height;
 } world_t;
